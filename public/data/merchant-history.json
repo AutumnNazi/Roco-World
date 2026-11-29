@@ -1,6 +1,6 @@
 {
     "schema_version": 1,
-    "updated_at": "2026-11-29 12:54:57",
+    "updated_at": "2026-11-29 21:53:53",
     "days": {
         "2026-09-14": {
             "date": "2026-09-14",
@@ -9402,7 +9402,7 @@
                     "index": 3,
                     "start_time": "2026-11-29 16:00:00",
                     "end_time": "2026-11-29 20:00:00",
-                    "recorded_at": "2026-11-29 12:54:57",
+                    "recorded_at": "2026-11-29 21:53:53",
                     "items": [
                         {
                             "name": "好战球",
@@ -9412,6 +9412,33 @@
                             "price": 3000,
                             "limit": 100,
                             "rare": false
+                        },
+                        {
+                            "name": "国王球",
+                            "category": "咕噜球",
+                            "description": "昂贵且好用的咕噜球，能十分轻易地捕捉精灵，并能提升精灵的天分。 曾经专供贵族使用，制作方法不明。",
+                            "image": "https://patchwiki.biligame.com/images/rocom/thumb/2/2e/jygbfxpdbup5weqy4zaqnyaw2fcfyrq.png/100px-100255.png",
+                            "price": 160000,
+                            "limit": 3,
+                            "rare": true
+                        },
+                        {
+                            "name": "紫莲刚玉",
+                            "category": "炼金材料",
+                            "description": "比较常用的炼金材料，可以用来合成咕噜球和技能石。 紫雀花王朝的贵族相信这是复活与不朽的象征，常常将紫莲刚玉制作成护身符随身携带。",
+                            "image": "https://patchwiki.biligame.com/images/rocom/thumb/9/9c/s7ej54xr4magmv0h0zag15jah6avwlc.png/100px-100682.png",
+                            "price": 1000,
+                            "limit": 100,
+                            "rare": false
+                        },
+                        {
+                            "name": "魔力果",
+                            "category": "精灵喂养材料",
+                            "description": "不太常见的果实，精灵食用后获得能力提升。 “精灵食物营养科的研究总是不见进展，这么多年了精灵还在吃果子。”",
+                            "image": "https://patchwiki.biligame.com/images/rocom/thumb/c/c6/5qe6rcdtfxe1gsrvgj3lrn033athx9p.png/100px-100668.png",
+                            "price": 6000,
+                            "limit": 20,
+                            "rare": false
                         }
                     ]
                 },
@@ -9419,7 +9446,7 @@
                     "index": 4,
                     "start_time": "2026-11-29 20:00:00",
                     "end_time": "2026-11-30 00:00:00",
-                    "recorded_at": "2026-11-29 12:54:57",
+                    "recorded_at": "2026-11-29 21:53:53",
                     "items": [
                         {
                             "name": "好战球",
@@ -9428,6 +9455,24 @@
                             "image": "https://patchwiki.biligame.com/images/rocom/thumb/7/79/kdfs6bmfy54gk7ak70arjxug91zv1z5.png/100px-Img_lumangqiu.png",
                             "price": 3000,
                             "limit": 100,
+                            "rare": false
+                        },
+                        {
+                            "name": "魔力果",
+                            "category": "精灵喂养材料",
+                            "description": "不太常见的果实，精灵食用后获得能力提升。 “精灵食物营养科的研究总是不见进展，这么多年了精灵还在吃果子。”",
+                            "image": "https://patchwiki.biligame.com/images/rocom/thumb/c/c6/5qe6rcdtfxe1gsrvgj3lrn033athx9p.png/100px-100668.png",
+                            "price": 6000,
+                            "limit": 20,
+                            "rare": false
+                        },
+                        {
+                            "name": "神奇的蛋",
+                            "category": "精灵蛋",
+                            "description": "蕴含着难以捉摸的魔力，不知道可以孵化出哪种精灵。",
+                            "image": "//img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_5390e1a946446e64d929ad89a3ad3eed.png",
+                            "price": 36000,
+                            "limit": 5,
                             "rare": false
                         }
                     ]
